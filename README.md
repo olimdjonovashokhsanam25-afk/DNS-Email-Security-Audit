@@ -1,7 +1,5 @@
 ﻿# DNS-Email-Security-Audit
 
-# DNS & Email Security Audit — Client Website
-
 > Domain/client details below are generalized (`clientdomain.com`). Swap in real details only with the client's permission.
 
 ## What I did
