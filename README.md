@@ -1,6 +1,6 @@
 ﻿# DNS-Email-Security-Audit
 
-> Domain/client details below are generalized (`clientdomain.com`). Swap in real details only with the client's permission.
+> Domain/client details below are generalized (`clientdomain.com`).
 
 ## What I did
 
